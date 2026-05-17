@@ -63,7 +63,6 @@
 ![](https://streak-stats.demolab.com/?user=Riteshawadhiya9&theme=dark&hide_border=false)<br/>
 
 ## GitHub Overview
-
 <table>
   <tr>
     <td>
@@ -73,13 +72,18 @@
       />
     </td>
     <td>
-     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riteshawadhiya9&layout=compact&theme=tokyonight" />
+      <img
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=riteshawadhiya9&layout=compact&theme=dracula&hide_border=false&langs_count=6"
+        alt="Most Used Languages"
+      />
     </td>
   </tr>
 </table>
-
 <br>
 
+<!-- <img src="https://streak-stats.demolab.com/?user=riteshawadhiya9&theme=tokyonight&hide_border=true" alt="Ritesh's GitHub Streak" /> -->
+
+<br>
 <a href="https://github.com/riteshawadhiya9">
   <img
     src="https://github-readme-activity-graph.vercel.app/graph?username=riteshawadhiya9&theme=tokyo-night&custom_title=Ritesh's%20Activity%20Graph&hide_border=true"
