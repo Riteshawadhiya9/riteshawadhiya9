@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light.svg">
+  <img alt="Ritesh Awadhiya" src="assets/light.svg">
+</picture>
+
 <!-- Top badge + header -->
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=riteshawadhya9.riteshawadhya9" />
 <p align="center">
