@@ -1,0 +1,38 @@
+name: Switch Profile Theme
+
+on:
+  workflow_dispatch:
+    inputs:
+      theme:
+        description: "Select your GitHub profile theme"
+        required: true
+        default: "marvel"
+        type: choice
+        options:
+          - original
+          - marvel
+
+permissions:
+  contents: write
+
+jobs:
+  switch-theme:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Switch README theme
+        env:
+          THEME: ${{ inputs.theme }}
+        run: |
+          cp "backup/README-${THEME}.md" README.md
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "Switch profile theme"
+          git push
