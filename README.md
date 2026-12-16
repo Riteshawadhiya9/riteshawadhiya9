@@ -56,12 +56,9 @@ MISSION: Build intelligent software that solves real problems
 
 ## 🌌 05 / The Multiverse — 3D Contributions
 
-<!-- Enable the workflow and run it once before uncommenting these images.
 <div align="center">
-  <img width="100%" src="profile-3d-contrib/profile-night-view.svg" alt="3D GitHub contributions" />
-  <img width="100%" src="https://raw.githubusercontent.com/Riteshawadhiya9/Riteshawadhiya9/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph" />
 </div>
--->
 
 ## 🎯 06 / Training Arena
 
