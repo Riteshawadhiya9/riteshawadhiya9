@@ -3823,20 +3823,20 @@
         </g>
         <g>
           <polygon
-            points="909.4,147.7689437438234 921.4,151.7689437438234
+            points="909.4,144.27864045000422 921.4,148.27864045000422
             921.4,198 909.4,194"
             fill="url(#glass)" stroke="#ff8b28"
             stroke-width=".6"/>
 
           <polygon
-            points="921.4,151.7689437438234 928.4,145.7689437438234
+            points="921.4,148.27864045000422 928.4,142.27864045000422
             928.4,192 921.4,198"
             fill="#451000" stroke="#ff8b28"
             stroke-width=".6"/>
 
           <polygon
-            points="909.4,147.7689437438234 916.4,141.7689437438234
-            928.4,145.7689437438234 921.4,151.7689437438234"
+            points="909.4,144.27864045000422 916.4,138.27864045000422
+            928.4,142.27864045000422 921.4,148.27864045000422"
             fill="#ff7800" stroke="#ff8b28"
             stroke-width=".7"
             filter='url(#glow)'>
@@ -8941,6 +8941,6 @@
     <text x="25" y="266"
     font-family="Arial,sans-serif"
     font-size="16" fill="#ff6900"
-    font-weight="700">1085 contributions in the last year</text>
+    font-weight="700">1088 contributions in the last year</text>
   
   </svg>
