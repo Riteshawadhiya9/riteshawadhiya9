@@ -6,11 +6,12 @@ on:
       theme:
         description: "Select your GitHub profile theme"
         required: true
-        default: "marvel"
+        default: "cyber"
         type: choice
         options:
           - original
           - marvel
+          - cyber
 
 permissions:
   contents: write
@@ -22,17 +23,24 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Switch README theme
         env:
           THEME: ${{ inputs.theme }}
         run: |
+          test -f "backup/README-${THEME}.md"
           cp "backup/README-${THEME}.md" README.md
 
-      - name: Commit and push changes
+      - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git diff --cached --quiet || git commit -m "Switch profile theme"
-          git push
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Switch profile theme"
+          git pull --rebase origin main
+          git push origin HEAD:main
