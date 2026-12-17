@@ -43,7 +43,7 @@
 
 <img src="assets/cyber-heading-analytics.svg" width="100%"/>
 
-<img src="assets/v3-analytics.svg?v=4" width="100%" alt="GitHub Analytics"/>
+<img src="https://raw.githubusercontent.com/Riteshawadhiya9/riteshawadhiya9/main/assets/v3-analytics.svg?v=5" width="100%" alt="GitHub Analytics"/>
 
 <!-- LEETCODE -->
 
