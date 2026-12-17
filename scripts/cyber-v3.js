@@ -74,13 +74,51 @@ function localImage(file,x,y,w,h) {
 }
 
 async function remoteImage(url,x,y,w,h) {
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`Icon failed: ${url}`);
-  const data = Buffer.from(await res.arrayBuffer())
-    .toString("base64");
-  return `<image x="${x}" y="${y}"
-    width="${w}" height="${h}"
-    href="data:image/svg+xml;base64,${data}"/>`;
+  const urls = [url];
+
+  if (url.includes("cdn.simpleicons.org")) {
+    const slug = url.split("/")[3];
+
+    urls.push(
+      `https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/${slug}.svg`
+    );
+  }
+
+  for (const source of urls) {
+    try {
+      const res = await fetch(source, {
+        signal: AbortSignal.timeout(15000)
+      });
+
+      if (!res.ok) continue;
+
+      let svg = await res.text();
+
+      if (!svg.includes("<svg")) continue;
+
+      if (url.includes("simpleicons.org")) {
+        svg = svg.replace("<svg", '<svg fill="#ffffff"');
+      }
+
+      const data = Buffer.from(svg).toString("base64");
+
+      return `<image x="${x}" y="${y}"
+        width="${w}" height="${h}"
+        href="data:image/svg+xml;base64,${data}"/>`;
+
+    } catch (error) {
+      console.warn("Icon source unavailable:", source);
+    }
+  }
+
+  return `
+    <rect x="${x}" y="${y}"
+      width="${w}" height="${h}"
+      rx="5" fill="#222" stroke="#ff6900"/>
+    <text x="${x+w/2}" y="${y+h/2+4}"
+      text-anchor="middle"
+      font-size="12" fill="#ff6900">&lt;/&gt;</text>
+  `;
 }
 
 // SECTION HEADINGS
