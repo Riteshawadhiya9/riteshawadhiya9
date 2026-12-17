@@ -15,7 +15,7 @@
 <a href="https://instagram.com/ritesh.723"><img src="assets/v3-social-instagram.svg" width="19%" alt="Instagram"/></a>
 <a href="mailto:riteshawadhiya2004@gmail.com"><img src="assets/v3-social-email.svg" width="19%" alt="Email"/></a>
 
-<img src="assets/cyber-about-v2.svg" width="100%" alt="About Me"/>
+<img src="assets/v3-about.svg" width="100%" alt="About Me"/>
 
 <!-- SPOTIFY -->
 
