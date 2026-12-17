@@ -412,14 +412,15 @@ async function githubData() {
     cursor=page.pageInfo.endCursor;
   } while(page.pageInfo.hasNextPage);
   user.repositories={nodes,totalCount:page.totalCount};
-  let commits=0; const now=new Date();
+  let commits=0, contributions=0; const now=new Date();
   for(let year=new Date(user.createdAt).getUTCFullYear();year<=now.getUTCFullYear();year++){
     const from=new Date(Math.max(Date.parse(user.createdAt),Date.UTC(year,0,1))).toISOString();
     const to=new Date(Math.min(now.getTime(),Date.UTC(year+1,0,1)-1)).toISOString();
-    const d=await gql(`query($login:String!,$from:DateTime!,$to:DateTime!){user(login:$login){contributionsCollection(from:$from,to:$to){totalCommitContributions}}}`,{login:USER,from,to});
+    const d=await gql(`query($login:String!,$from:DateTime!,$to:DateTime!){user(login:$login){contributionsCollection(from:$from,to:$to){totalCommitContributions contributionCalendar{totalContributions}}}}`,{login:USER,from,to});
     commits+=d.user.contributionsCollection.totalCommitContributions;
+    contributions+=d.user.contributionsCollection.contributionCalendar.totalContributions;
   }
-  user.totals={commits,prs:user.pullRequests.totalCount,issues:user.issues.totalCount}; return user;
+  user.totals={commits,contributions,prs:user.pullRequests.totalCount,issues:user.issues.totalCount}; return user;
 }
 
 // GITHUB ANALYTICS
@@ -455,7 +456,10 @@ function analytics(user) {
   const total=sorted.reduce((s,v)=>s+v[1].size,0);
 
   const top=sorted;
-  const H=Math.max(205, 85+top.length*22);
+  const H=Math.max(245, 85+top.length*22);
+  const statsStart=70;
+  const statsGap=(H-100)/4;
+  const heatY=Math.round((H-100)/2);
   let donut="",legend="",offset=0;
   const circumference=2*Math.PI*40;
 
@@ -493,14 +497,15 @@ function analytics(user) {
       const color=colors[Math.min(d.contributionCount,4)];
 
       heatmap+=`<rect x="${352+x*10}"
-        y="${55+y*12}" width="8" height="10"
+        y="${heatY+y*12}" width="8" height="10"
         rx="2" fill="${color}"/>`;
     });
   });
 
   const stats=[
     ["Total Repositories",user.repositories.totalCount,"repo"],
-    ["Total Commits",user.totals.commits,"commit"],
+    ["Commit Contributions",user.totals.commits,"commit"],
+    ["Total Contributions",user.totals.contributions,"commit"],
     ["Total Pull Requests",user.totals.prs,"pull"],
     ["Total Issues",user.totals.issues,"issue"]
   ];
@@ -512,9 +517,9 @@ function analytics(user) {
 
     ${icon("repo",18,12,23)} ${txt(49,32,"GitHub Stats",23,W,700)}
     ${stats.map(([label,value,symbol],i)=>`
-      ${icon(symbol,18,55+i*31,16)}
-      ${txt(42,70+i*31,label,14,M)}
-      <text x="303" y="${70+i*31}"
+      ${icon(symbol,18,statsStart-15+i*statsGap,16)}
+      ${txt(42,statsStart+i*statsGap,label,14,M)}
+      <text x="303" y="${statsStart+i*statsGap}"
         text-anchor="end" font-family="Arial"
         font-size="17" font-weight="bold" fill="white">
         ${value.toLocaleString("en-US")}
@@ -523,9 +528,9 @@ function analytics(user) {
 
     ${icon("flame",354,12,23)} ${txt(385,32,"Streak",23,W,700)}
     ${heatmap}
-    ${txt(517,79,"Current Streak",13,M)}
-    ${txt(517,110,streak+" Days",23,O,700)}
-    ${txt(357,176,"Last 15 weeks",13,M)}
+    ${txt(517,heatY+24,"Current Streak",13,M)}
+    ${txt(517,heatY+55,streak+" Days",23,O,700)}
+    ${txt(357,heatY+110,"Last 15 weeks",13,M)}
 
     ${icon("code",692,12,23)} ${txt(724,32,"Top Languages",22,W,700)}
     ${donut}
