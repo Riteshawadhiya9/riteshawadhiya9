@@ -1,4 +1,4 @@
-
+const { icon } = require("./cyber-icons");
 const fs = require("node:fs");
 
 const USER = "Riteshawadhiya9";
@@ -121,6 +121,56 @@ async function remoteImage(url,x,y,w,h) {
   `;
 }
 
+function aboutMe() {
+  const old = fs.readFileSync(
+    "assets/cyber-about-v2.svg", "utf8"
+  );
+
+  const robot = old.match(/<image\b[\s\S]*?(?:\/>|<\/image>)/)?.[0];
+
+  if (!robot) {
+    throw new Error("Existing robot image not found");
+  }
+
+  function badge(x,w,label,symbol) {
+    return `
+      <rect x="${x}" y="151"
+        width="${w}" height="31" rx="10"
+        fill="#101010" stroke="#a94a18"/>
+      ${icon(symbol,x+7,157,19)}
+      ${txt(x+31,171,label,12,W)}
+    `;
+  }
+
+  save("v3-about",1000,195,`
+    ${robot}
+
+    <path d="M278 20V177"
+      stroke="${O}" stroke-width="2"/>
+
+    ${icon("user",302,9,27)}
+
+    <text x="340" y="32"
+      font-family="Arial" font-size="29"
+      font-weight="bold" fill="white">
+      About <tspan fill="${O}">Me</tspan>
+    </text>
+
+    ${txt(302,62,
+      "I'm Ritesh Awadhiya, a final-year B.Tech CSE (AIML)",20)}
+    ${txt(302,87,
+      "student and a passionate Full Stack Developer.",20)}
+    ${txt(302,112,
+      "I build scalable applications and explore Generative AI,",20)}
+    ${txt(302,137,
+      "RAG and Agentic Systems to solve real-world problems.",20)}
+
+    ${badge(302,160,"B.Tech CSE (AIML)","graduation")}
+    ${badge(470,166,"Full Stack Developer","code")}
+    ${badge(644,132,"GenAI & RAG","brain")}
+    ${badge(784,207,"Open to Opportunities","target")}
+  `);
+}
 // SECTION HEADINGS
 
 const headings = [
@@ -268,90 +318,108 @@ function projects() {
 // TECH STACK WITH INDIVIDUAL BOXES
 
 async function techStack() {
-  const icons = [
-    ["java","Java"],["python","Python"],
-    ["ts","TypeScript"],["react","React"],
-    ["nextjs","Next.js"],["nodejs","Node.js"],
-    ["express","Express"],["mongodb","MongoDB"],
-    ["supabase","Supabase"],["git","Git"]
+  const rows = [
+    [
+      ["java","Java"],
+      ["python","Python"],
+      ["ts","TypeScript"],
+      ["react","React"],
+      ["nextjs","Next.js"],
+      ["nodejs","Node.js"],
+      ["express","Express"],
+      ["mongodb","MongoDB"],
+      ["supabase","Supabase"],
+      ["git","Git"]
+    ],
+    [
+      [null,"LangChain","link"],
+      [null,"LangSmith","terminal"],
+      [null,"RAG","database"],
+      [null,"GenAI","brain"],
+      ["tailwind","Tailwind"],
+      ["mysql","MySQL"],
+      ["docker","Docker"],
+      ["postman","Postman"],
+      ["github","GitHub"],
+      ["vscode","VS Code"]
+    ]
   ];
 
-  let body="";
+  let body = "";
 
-  for(let i=0;i<icons.length;i++) {
-    const [id,label]=icons[i];
-    const x=i*100+8;
+  for (let row=0; row<rows.length; row++) {
+    const y = row === 0 ? 5 : 140;
 
-    body+=`
-      <rect x="${x}" y="5" width="84" height="65"
-        rx="10" fill="#080808" stroke="#666"/>
-      ${await remoteImage(
-        `https://skillicons.dev/icons?i=${id}&theme=dark`,
-        x+19,13,46,46
-      )}
-      <text x="${x+42}" y="89" text-anchor="middle"
-        font-family="Arial" font-size="14" fill="white">
-        ${label}
-      </text>`;
+    for (let i=0;i<rows[row].length;i++) {
+      const [id,label,symbol] = rows[row][i];
+      const x = i*100+8;
+
+      const logo = id
+        ? await remoteImage(
+            `https://skillicons.dev/icons?i=${id}&theme=dark`,
+            x+19,y+9,46,46
+          )
+        : icon(symbol,x+23,y+12,38);
+
+      body += `
+        <rect x="${x}" y="${y}"
+          width="84" height="65" rx="10"
+          fill="#090909" stroke="#75401e"/>
+
+        ${logo}
+
+        <text x="${x+42}" y="${y+84}"
+          text-anchor="middle"
+          font-family="Arial" font-size="14"
+          fill="white">${label}</text>
+      `;
+    }
   }
 
-  save("v3-tech-stack",1000,100,body);
+  body += `
+    ${txt(12,123,"AI, Frameworks & Tools",19,O,700)}
+    <path d="M245 117H985"
+      stroke="${O}" stroke-width="1"/>
+  `;
+
+  save("v3-tech-stack",1000,240,body);
 }
 
 // FETCH REAL GITHUB DATA
 
-async function githubData() {
-  const query = `
-    query($login:String!) {
-      user(login:$login) {
-        repositories(first:100,
-          ownerAffiliations:OWNER,
-          privacy:PUBLIC) {
-          totalCount
-          nodes {
-            languages(first:10,
-              orderBy:{field:SIZE,direction:DESC}) {
-              edges { size node { name color } }
-            }
-          }
-        }
-        contributionsCollection {
-          totalCommitContributions
-          totalPullRequestContributions
-          totalIssueContributions
-          contributionCalendar {
-            totalContributions
-            weeks {
-              contributionDays {
-                date
-                contributionCount
-              }
-            }
-          }
-        }
-      }
-    }`;
-
-  const res=await fetch("https://api.github.com/graphql",{
-    method:"POST",
-    headers:{
-      Authorization:`Bearer ${process.env.GITHUB_TOKEN}`,
-      "Content-Type":"application/json",
-      "User-Agent":"Cyber-Profile"
-    },
-    body:JSON.stringify({
-      query,
-      variables:{login:USER}
-    })
+async function gql(query, variables) {
+  const res = await fetch("https://api.github.com/graphql", {
+    method: "POST", headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, "Content-Type": "application/json", "User-Agent": "Cyber-Profile" },
+    body: JSON.stringify({query, variables}), signal: AbortSignal.timeout(30000)
   });
-
-  const json=await res.json();
-
-  if(!res.ok || json.errors || !json.data?.user) {
-    throw new Error(JSON.stringify(json.errors || json));
+  const json = await res.json();
+  if (!res.ok || json.errors) throw new Error(JSON.stringify(json.errors || json));
+  return json.data;
+}
+async function githubData() {
+  const {user} = await gql(`query($login:String!){user(login:$login){createdAt pullRequests{totalCount} issues{totalCount} contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}`, {login:USER});
+  const nodes=[]; let cursor=null, page;
+  do {
+    const data=await gql(`query($login:String!,$cursor:String){user(login:$login){repositories(first:50,after:$cursor,ownerAffiliations:[OWNER]){totalCount pageInfo{hasNextPage endCursor} nodes{id languages(first:100){edges{size node{name color}} pageInfo{hasNextPage endCursor}}}}}}`,{login:USER,cursor});
+    page=data.user.repositories;
+    for(const repo of page.nodes){
+      while(repo.languages.pageInfo.hasNextPage){
+        const d=await gql(`query($id:ID!,$cursor:String){node(id:$id){... on Repository{languages(first:100,after:$cursor){edges{size node{name color}} pageInfo{hasNextPage endCursor}}}}}`,{id:repo.id,cursor:repo.languages.pageInfo.endCursor});
+        repo.languages.edges.push(...d.node.languages.edges); repo.languages.pageInfo=d.node.languages.pageInfo;
+      }
+      nodes.push(repo);
+    }
+    cursor=page.pageInfo.endCursor;
+  } while(page.pageInfo.hasNextPage);
+  user.repositories={nodes,totalCount:page.totalCount};
+  let commits=0; const now=new Date();
+  for(let year=new Date(user.createdAt).getUTCFullYear();year<=now.getUTCFullYear();year++){
+    const from=new Date(Math.max(Date.parse(user.createdAt),Date.UTC(year,0,1))).toISOString();
+    const to=new Date(Math.min(now.getTime(),Date.UTC(year+1,0,1)-1)).toISOString();
+    const d=await gql(`query($login:String!,$from:DateTime!,$to:DateTime!){user(login:$login){contributionsCollection(from:$from,to:$to){totalCommitContributions}}}`,{login:USER,from,to});
+    commits+=d.user.contributionsCollection.totalCommitContributions;
   }
-
-  return json.data.user;
+  user.totals={commits,prs:user.pullRequests.totalCount,issues:user.issues.totalCount}; return user;
 }
 
 // GITHUB ANALYTICS
@@ -386,12 +454,8 @@ function analytics(user) {
 
   const total=sorted.reduce((s,v)=>s+v[1].size,0);
 
-  const top=sorted.slice(0,4);
-  const other=sorted.slice(4)
-    .reduce((s,v)=>s+v[1].size,0);
-
-  if(other>0) top.push(["Other",{size:other,color:"#777"}]);
-
+  const top=sorted;
+  const H=Math.max(205, 85+top.length*22);
   let donut="",legend="",offset=0;
   const circumference=2*Math.PI*40;
 
@@ -399,19 +463,19 @@ function analytics(user) {
     const percent=total?v.size/total:0;
     const length=percent*circumference;
 
-    donut+=`<circle cx="735" cy="112" r="40"
+    donut+=`<circle cx="735" cy="${H/2}" r="40"
       fill="none" stroke="${v.color||O}"
       stroke-width="19"
       stroke-dasharray="${length} ${circumference}"
       stroke-dashoffset="${-offset}"
-      transform="rotate(-90 735 112)"/>`;
+      transform="rotate(-90 735 ${H/2})"/>`;
 
     legend+=`
       <circle cx="800" cy="${72+i*22}" r="4"
         fill="${v.color||O}"/>
-      ${txt(812,77+i*22,name,12)}
-      ${txt(953,77+i*22,
-        Math.round(percent*100)+"%",12)}
+      ${txt(812,77+i*22,name,11)}
+      ${txt(946,77+i*22,
+        (percent*100).toFixed(2)+"%",12)}
     `;
 
     offset+=length;
@@ -420,7 +484,8 @@ function analytics(user) {
   let heatmap="";
 
   weeks.slice(-15).forEach((week,x)=>{
-    week.contributionDays.forEach((d,y)=>{
+    week.contributionDays.forEach(d=>{
+      const y=new Date(d.date+"T00:00:00Z").getUTCDay();
       const colors=[
         "#202020","#542100","#a53b00",
         "#e85a00","#ff8500"
@@ -434,20 +499,21 @@ function analytics(user) {
   });
 
   const stats=[
-    ["Public Repositories",user.repositories.totalCount],
-    ["Commits (year)",c.totalCommitContributions],
-    ["Pull Requests (year)",c.totalPullRequestContributions],
-    ["Issues (year)",c.totalIssueContributions]
+    ["Total Repositories",user.repositories.totalCount,"repo"],
+    ["Total Commits",user.totals.commits,"commit"],
+    ["Total Pull Requests",user.totals.prs,"pull"],
+    ["Total Issues",user.totals.issues,"issue"]
   ];
 
-  save("v3-analytics",1000,200,`
-    ${panel(3,3,320,194)}
-    ${panel(340,3,320,194)}
-    ${panel(677,3,320,194)}
+  save("v3-analytics",1000,H,`
+    ${panel(3,3,320,H-6)}
+    ${panel(340,3,320,H-6)}
+    ${panel(677,3,320,H-6)}
 
-    ${txt(20,32,"GitHub Stats",23,W,700)}
-    ${stats.map(([label,value],i)=>`
-      ${txt(20,70+i*31,label,15,M)}
+    ${icon("repo",18,12,23)} ${txt(49,32,"GitHub Stats",23,W,700)}
+    ${stats.map(([label,value,symbol],i)=>`
+      ${icon(symbol,18,55+i*31,16)}
+      ${txt(42,70+i*31,label,14,M)}
       <text x="303" y="${70+i*31}"
         text-anchor="end" font-family="Arial"
         font-size="17" font-weight="bold" fill="white">
@@ -455,16 +521,16 @@ function analytics(user) {
       </text>
     `).join("")}
 
-    ${txt(357,32,"Streak",23,W,700)}
+    ${icon("flame",354,12,23)} ${txt(385,32,"Streak",23,W,700)}
     ${heatmap}
     ${txt(517,79,"Current Streak",13,M)}
     ${txt(517,110,streak+" Days",23,O,700)}
     ${txt(357,176,"Last 15 weeks",13,M)}
 
-    ${txt(694,32,"Top Languages",23,W,700)}
+    ${icon("code",692,12,23)} ${txt(724,32,"Top Languages",22,W,700)}
     ${donut}
     ${legend}
-    ${txt(694,181,"Public repository languages",11,M)}
+    ${txt(694,H-12,"Accessible repository languages",11,M)}
   `);
 }
 
@@ -513,20 +579,20 @@ async function leetcode() {
 
   save("v3-leetcode",1000,110,`
     ${panel(3,3,994,104)}
-    ${txt(25,64,"LeetCode",25,W,700)}
+    ${icon("leetcode",20,32,43)} ${txt(75,66,"LeetCode",25,W,700)}
 
     <path d="M220 20 V90 M475 20 V90 M735 20 V90"
       stroke="#444"/>
 
-    ${txt(250,39,"Problems Solved",16,M)}
-    ${txt(250,75,solved??"N/A",32,O,700)}
+    ${icon("chart",235,35,35)} ${txt(280,39,"Problems Solved",16,M)}
+    ${txt(280,75,solved??"N/A",32,O,700)}
 
-    ${txt(505,39,"Contest Rating",16,M)}
-    ${txt(505,75,rating?Math.round(rating):"Unrated",
+    ${icon("trophy",490,35,35)} ${txt(535,39,"Contest Rating",16,M)}
+    ${txt(535,75,rating?Math.round(rating):"Unrated",
       29,O,700)}
 
-    ${txt(765,39,"Badges",16,M)}
-    ${txt(765,75,u.badges?.length??"N/A",32,O,700)}
+    ${icon("badge",750,35,35)} ${txt(795,39,"Badges",16,M)}
+    ${txt(795,75,u.badges?.length??"N/A",32,O,700)}
 
     <path d="M900 80 L914 65 L930 72
       L946 48 L960 53 L980 29"
@@ -552,23 +618,23 @@ function graph(user) {
   for(let row=6;row>=0;row--) {
     for(let col=0;col<weeks.length;col++) {
 
-      const day=weeks[col].contributionDays[row];
+      const day=weeks[col].contributionDays.find(d=>new Date(d.date+"T00:00:00Z").getUTCDay()===row);
       if(!day) continue;
 
       const count=day.contributionCount;
 
       const x=65+col*15.7+row*7;
-      const y=220-row*12;
+      const y=242-row*12;
 
       const h=count
-        ? Math.min(135,12+Math.sqrt(count)*19)
+        ? Math.min(76,5+Math.sqrt(count)*10)
         : 2;
 
       const top=y-h;
 
-      const front=count?"#d44700":"#171717";
-      const side=count?"#732000":"#0d0d0d";
-      const roof=count?"#ff9b24":"#242424";
+      const front=count?"url(#glass)":"#171717";
+      const side=count?"#451000":"#0d0d0d";
+      const roof=count?"#ff7800":"#242424";
       const stroke=count?"#ff8b28":"#454545";
 
       buildings+=`
@@ -603,9 +669,10 @@ function graph(user) {
   }
 
   save("v3-3d-graph",1000,285,`
+    <defs><linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff6900" stop-opacity=".8"/><stop offset="1" stop-color="#260600"/></linearGradient></defs>
     ${panel(3,3,994,279)}
 
-    ${txt(25,35,"3D Contribution Universe",24,W,700)}
+    ${icon("cube",20,13,28)} ${txt(58,35,"3D Contribution Graph",24,W,700)}
     ${txt(25,60,"GitHub activity — last year",14,M)}
 
     ${buildings}
@@ -623,6 +690,7 @@ async function main() {
 
   await socials();
   projects();
+  aboutMe();
   await techStack();
 
   const user=await githubData();
