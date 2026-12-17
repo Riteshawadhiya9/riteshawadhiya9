@@ -1,0 +1,33 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg"
+    width="1000" height="44" viewBox="0 0 1000 44">
+    <defs>
+      <filter id="glow">
+        <feGaussianBlur stdDeviation="3" result="b"/>
+        <feMerge>
+          <feMergeNode in="b"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+      <linearGradient id="fire" x2="0" y2="1">
+        <stop stop-color="#ffce55"/>
+        <stop offset=".5" stop-color="#ff6900"/>
+        <stop offset="1" stop-color="#7c1000"/>
+      </linearGradient>
+    </defs>
+    <rect width="1000" height="44" fill="#050505"/>
+    
+    <text x="15" y="29" font-size="24"
+      font-weight="bold" font-family="Arial" fill="white">
+      Animated Contribution <tspan fill="#ff6900">Snake</tspan>
+    </text>
+    <path d="M360 23 H985"
+      stroke="#ff6900" stroke-width="1"/>
+    <circle cy="23" r="3" fill="#ffb75c"
+      filter="url(#glow)">
+      <animate attributeName="cx"
+        values="360;985;360"
+        dur="6s" repeatCount="indefinite"/>
+    </circle>
+  
+  </svg>

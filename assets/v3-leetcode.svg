@@ -1,0 +1,74 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg"
+    width="1000" height="110" viewBox="0 0 1000 110">
+    <defs>
+      <filter id="glow">
+        <feGaussianBlur stdDeviation="3" result="b"/>
+        <feMerge>
+          <feMergeNode in="b"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+      <linearGradient id="fire" x2="0" y2="1">
+        <stop stop-color="#ffce55"/>
+        <stop offset=".5" stop-color="#ff6900"/>
+        <stop offset="1" stop-color="#7c1000"/>
+      </linearGradient>
+    </defs>
+    <rect width="1000" height="110" fill="#050505"/>
+    
+    
+  <rect x="3" y="3" width="994" height="104"
+    rx="14" fill="#090909" stroke="#a94a18"/>
+  <rect x="4" y="4" width="992" height="102"
+    rx="14" fill="none" stroke="#ff6900"
+    stroke-width="1.5" stroke-dasharray="65 2500">
+    <animate attributeName="stroke-dashoffset"
+      from="0" to="-2565" dur="10s"
+      repeatCount="indefinite"/>
+  </rect>
+    <text x="25" y="64"
+    font-family="Arial,sans-serif"
+    font-size="25" fill="#ffffff"
+    font-weight="700">LeetCode</text>
+
+    <path d="M220 20 V90 M475 20 V90 M735 20 V90"
+      stroke="#444"/>
+
+    <text x="250" y="39"
+    font-family="Arial,sans-serif"
+    font-size="16" fill="#bdbdbd"
+    font-weight="400">Problems Solved</text>
+    <text x="250" y="75"
+    font-family="Arial,sans-serif"
+    font-size="32" fill="#ff6900"
+    font-weight="700">370</text>
+
+    <text x="505" y="39"
+    font-family="Arial,sans-serif"
+    font-size="16" fill="#bdbdbd"
+    font-weight="400">Contest Rating</text>
+    <text x="505" y="75"
+    font-family="Arial,sans-serif"
+    font-size="29" fill="#ff6900"
+    font-weight="700">1278</text>
+
+    <text x="765" y="39"
+    font-family="Arial,sans-serif"
+    font-size="16" fill="#bdbdbd"
+    font-weight="400">Badges</text>
+    <text x="765" y="75"
+    font-family="Arial,sans-serif"
+    font-size="32" fill="#ff6900"
+    font-weight="700">9</text>
+
+    <path d="M900 80 L914 65 L930 72
+      L946 48 L960 53 L980 29"
+      fill="none" stroke="#ff6900" stroke-width="3"
+      filter="url(#glow)">
+      <animate attributeName="opacity"
+        values=".4;1;.4" dur="3s"
+        repeatCount="indefinite"/>
+    </path>
+  
+  </svg>
