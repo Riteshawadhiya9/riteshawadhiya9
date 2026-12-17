@@ -440,6 +440,13 @@ function analytics(user) {
     i--;
   }
 
+  let longestStreak = 0;
+  let runningStreak = 0;
+  for (const day of days) {
+    runningStreak = day.contributionCount > 0 ? runningStreak + 1 : 0;
+    longestStreak = Math.max(longestStreak, runningStreak);
+  }
+
   const lang={};
 
   for(const repo of user.repositories.nodes) {
@@ -459,7 +466,7 @@ function analytics(user) {
   const H=Math.max(245, 85+top.length*22);
   const statsStart=70;
   const statsGap=(H-100)/4;
-  const heatY=Math.round((H-100)/2);
+  const heatY=Math.round((H-245)/2)+132;
   let donut="",legend="",offset=0;
   const circumference=2*Math.PI*40;
 
@@ -485,20 +492,16 @@ function analytics(user) {
     offset+=length;
   });
 
-  let heatmap="";
-
+  const heatColors = ["#202020", "#542100", "#a53b00", "#e85a00", "#ff8500"];
+  let heatmap = "";
   weeks.slice(-15).forEach((week,x)=>{
     week.contributionDays.forEach(d=>{
-      const y=new Date(d.date+"T00:00:00Z").getUTCDay();
-      const colors=[
-        "#202020","#542100","#a53b00",
-        "#e85a00","#ff8500"
-      ];
-      const color=colors[Math.min(d.contributionCount,4)];
-
-      heatmap+=`<rect x="${352+x*10}"
-        y="${heatY+y*12}" width="8" height="10"
-        rx="2" fill="${color}"/>`;
+      const y = new Date(d.date+"T00:00:00Z").getUTCDay();
+      const color = heatColors[Math.min(d.contributionCount,4)];
+      heatmap += `<rect x="${359+x*19}" y="${heatY+y*12}"
+        width="15" height="9" rx="2" fill="${color}">
+        <title>${esc(d.date)}: ${d.contributionCount} contributions</title>
+      </rect>`;
     });
   });
 
@@ -526,11 +529,35 @@ function analytics(user) {
       </text>
     `).join("")}
 
-    ${icon("flame",354,12,23)} ${txt(385,32,"Streak",23,W,700)}
+    <g>
+      ${icon("flame",354,12,23)}
+      <animate attributeName="opacity" values="1;.55;1"
+        dur="1.4s" repeatCount="indefinite"/>
+    </g>
+    <g filter="url(#glow)" opacity=".45">
+      ${icon("flame",354,12,23)}
+      <animate attributeName="opacity" values=".15;.65;.15"
+        dur="1.4s" repeatCount="indefinite"/>
+    </g>
+    ${txt(385,32,"Streak",23,W,700)}
+
+    <rect x="354" y="46" width="140" height="76" rx="10"
+      fill="#19110c" stroke="#71340c"/>
+    <rect x="506" y="46" width="140" height="76" rx="10"
+      fill="#19110c" stroke="#71340c"/>
+    <g font-family="Arial,sans-serif" text-anchor="middle">
+      <text x="424" y="65" font-size="13" fill="${M}">Current Streak</text>
+      <text x="424" y="96" font-size="25" font-weight="bold" fill="${O}">${streak} Days</text>
+      <text x="576" y="65" font-size="13" fill="${M}">Longest Streak</text>
+      <text x="576" y="96" font-size="25" font-weight="bold" fill="#ffad42">${longestStreak} Days</text>
+      <text x="576" y="113" font-size="10" fill="${M}">Past year</text>
+    </g>
     ${heatmap}
-    ${txt(517,heatY+24,"Current Streak",13,M)}
-    ${txt(517,heatY+55,streak+" Days",23,O,700)}
-    ${txt(357,heatY+110,"Last 15 weeks",13,M)}
+    ${txt(359,heatY+99,"Last 15 weeks",11,M)}
+    ${txt(539,heatY+99,"Less",10,M)}
+    ${heatColors.map((color,i)=>`<rect x="${565+i*11}" y="${heatY+90}"
+      width="9" height="9" rx="2" fill="${color}"/>`).join("")}
+    ${txt(623,heatY+99,"More",10,M)}
 
     ${icon("code",692,12,23)} ${txt(724,32,"Top Languages",22,W,700)}
     ${donut}
