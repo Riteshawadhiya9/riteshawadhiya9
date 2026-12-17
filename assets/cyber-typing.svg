@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="60" viewBox="0 0 1000 60">
+
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="typing">
+      <rect x="42" y="0" width="0" height="60">
+        <animate attributeName="width"
+          values="0;920;920;0"
+          keyTimes="0;0.55;0.92;1"
+          dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect width="1000" height="60" fill="#050505"/>
+
+  <rect x="16" y="9" width="968" height="42" rx="21"
+        fill="#100904" stroke="#ff6900"
+        stroke-width="1.5" filter="url(#glow)"/>
+
+  <text x="42" y="37" fill="#fff2e8"
+        font-family="Arial,sans-serif"
+        font-size="18" font-weight="bold"
+        clip-path="url(#typing)">
+    Exploring the endless possibilities of web development, building solutions that make an impact.
+  </text>
+
+  <rect x="42" y="19" width="2" height="23" fill="#ff7900">
+    <animate attributeName="x"
+      values="42;958;958;42"
+      keyTimes="0;0.55;0.92;1"
+      dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity"
+      values="1;0;1" dur="0.8s"
+      repeatCount="indefinite"/>
+  </rect>
+</svg>
