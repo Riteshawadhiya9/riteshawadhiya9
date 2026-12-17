@@ -1,6 +1,6 @@
 
   <svg xmlns="http://www.w3.org/2000/svg"
-    width="1000" height="200" viewBox="0 0 1000 200">
+    width="1000" height="283" viewBox="0 0 1000 283">
     <defs>
       <filter id="glow">
         <feGaussianBlur stdDeviation="3" result="b"/>
@@ -15,12 +15,12 @@
         <stop offset="1" stop-color="#7c1000"/>
       </linearGradient>
     </defs>
-    <rect width="1000" height="200" fill="#050505"/>
+    <rect width="1000" height="283" fill="#050505"/>
     
     
-  <rect x="3" y="3" width="320" height="194"
+  <rect x="3" y="3" width="320" height="277"
     rx="14" fill="#090909" stroke="#a94a18"/>
-  <rect x="4" y="4" width="318" height="192"
+  <rect x="4" y="4" width="318" height="275"
     rx="14" fill="none" stroke="#ff6900"
     stroke-width="1.5" stroke-dasharray="65 2500">
     <animate attributeName="stroke-dashoffset"
@@ -28,9 +28,9 @@
       repeatCount="indefinite"/>
   </rect>
     
-  <rect x="340" y="3" width="320" height="194"
+  <rect x="340" y="3" width="320" height="277"
     rx="14" fill="#090909" stroke="#a94a18"/>
-  <rect x="341" y="4" width="318" height="192"
+  <rect x="341" y="4" width="318" height="275"
     rx="14" fill="none" stroke="#ff6900"
     stroke-width="1.5" stroke-dasharray="65 2500">
     <animate attributeName="stroke-dashoffset"
@@ -38,9 +38,9 @@
       repeatCount="indefinite"/>
   </rect>
     
-  <rect x="677" y="3" width="320" height="194"
+  <rect x="677" y="3" width="320" height="277"
     rx="14" fill="#090909" stroke="#a94a18"/>
-  <rect x="678" y="4" width="318" height="192"
+  <rect x="678" y="4" width="318" height="275"
     rx="14" fill="none" stroke="#ff6900"
     stroke-width="1.5" stroke-dasharray="65 2500">
     <animate attributeName="stroke-dashoffset"
@@ -48,53 +48,87 @@
       repeatCount="indefinite"/>
   </rect>
 
-    <text x="20" y="32"
+    <g transform="translate(18 12) scale(0.9583333333333334)"
+    color="#ff6900" stroke="#ff6900" fill="none"
+    stroke-width="1.8" stroke-linecap="round"
+    stroke-linejoin="round">
+    <rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 2v16 M4 18h16"/>
+  </g> <text x="49" y="32"
     font-family="Arial,sans-serif"
     font-size="23" fill="#ffffff"
     font-weight="700">GitHub Stats</text>
     
-      <text x="20" y="70"
+      <g transform="translate(18 55) scale(0.6666666666666666)"
+    color="#ff6900" stroke="#ff6900" fill="none"
+    stroke-width="1.8" stroke-linecap="round"
+    stroke-linejoin="round">
+    <rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 2v16 M4 18h16"/>
+  </g>
+      <text x="42" y="70"
     font-family="Arial,sans-serif"
-    font-size="15" fill="#bdbdbd"
-    font-weight="400">Public Repositories</text>
+    font-size="14" fill="#bdbdbd"
+    font-weight="400">Total Repositories</text>
       <text x="303" y="70"
         text-anchor="end" font-family="Arial"
         font-size="17" font-weight="bold" fill="white">
-        34
+        47
       </text>
     
-      <text x="20" y="101"
+      <g transform="translate(18 86) scale(0.6666666666666666)"
+    color="#ff6900" stroke="#ff6900" fill="none"
+    stroke-width="1.8" stroke-linecap="round"
+    stroke-linejoin="round">
+    <circle cx="12" cy="12" r="5"/><path d="M0 12h7 M17 12h7"/>
+  </g>
+      <text x="42" y="101"
     font-family="Arial,sans-serif"
-    font-size="15" fill="#bdbdbd"
-    font-weight="400">Commits (year)</text>
+    font-size="14" fill="#bdbdbd"
+    font-weight="400">Total Commits</text>
       <text x="303" y="101"
         text-anchor="end" font-family="Arial"
         font-size="17" font-weight="bold" fill="white">
-        517
+        562
       </text>
     
-      <text x="20" y="132"
+      <g transform="translate(18 117) scale(0.6666666666666666)"
+    color="#ff6900" stroke="#ff6900" fill="none"
+    stroke-width="1.8" stroke-linecap="round"
+    stroke-linejoin="round">
+    <circle cx="6" cy="5" r="3"/><circle cx="6" cy="19" r="3"/><circle cx="18" cy="19" r="3"/><path d="M6 8v8 M18 16V8q0-3-6-3"/>
+  </g>
+      <text x="42" y="132"
     font-family="Arial,sans-serif"
-    font-size="15" fill="#bdbdbd"
-    font-weight="400">Pull Requests (year)</text>
+    font-size="14" fill="#bdbdbd"
+    font-weight="400">Total Pull Requests</text>
       <text x="303" y="132"
         text-anchor="end" font-family="Arial"
         font-size="17" font-weight="bold" fill="white">
-        1
+        16
       </text>
     
-      <text x="20" y="163"
+      <g transform="translate(18 148) scale(0.6666666666666666)"
+    color="#ff6900" stroke="#ff6900" fill="none"
+    stroke-width="1.8" stroke-linecap="round"
+    stroke-linejoin="round">
+    <circle cx="12" cy="12" r="10"/><path d="M12 5v9 M12 17v2"/>
+  </g>
+      <text x="42" y="163"
     font-family="Arial,sans-serif"
-    font-size="15" fill="#bdbdbd"
-    font-weight="400">Issues (year)</text>
+    font-size="14" fill="#bdbdbd"
+    font-weight="400">Total Issues</text>
       <text x="303" y="163"
         text-anchor="end" font-family="Arial"
         font-size="17" font-weight="bold" fill="white">
-        0
+        2
       </text>
     
 
-    <text x="357" y="32"
+    <g transform="translate(354 12) scale(0.9583333333333334)"
+    color="#ff6900" stroke="#ff6900" fill="none"
+    stroke-width="1.8" stroke-linecap="round"
+    stroke-linejoin="round">
+    <path d="M12 2c2 6 9 8 9 14a9 9 0 0 1-18 0c0-5 4-8 5-11 0 5 3 6 4-3z" fill="currentColor"/>
+  </g> <text x="385" y="32"
     font-family="Arial,sans-serif"
     font-size="23" fill="#ffffff"
     font-weight="700">Streak</text>
@@ -318,95 +352,164 @@
     font-size="13" fill="#bdbdbd"
     font-weight="400">Last 15 weeks</text>
 
-    <text x="694" y="32"
+    <g transform="translate(692 12) scale(0.9583333333333334)"
+    color="#ff6900" stroke="#ff6900" fill="none"
+    stroke-width="1.8" stroke-linecap="round"
+    stroke-linejoin="round">
+    <path d="M8 5L2 12l6 7 M16 5l6 7-6 7 M14 3l-4 18"/>
+  </g> <text x="724" y="32"
     font-family="Arial,sans-serif"
-    font-size="23" fill="#ffffff"
+    font-size="22" fill="#ffffff"
     font-weight="700">Top Languages</text>
-    <circle cx="735" cy="112" r="40"
-      fill="none" stroke="#f1e05a"
+    <circle cx="735" cy="141.5" r="40"
+      fill="none" stroke="#e34c26"
       stroke-width="19"
-      stroke-dasharray="73.91142040169369 251.32741228718345"
+      stroke-dasharray="101.84187409336187 251.32741228718345"
       stroke-dashoffset="0"
-      transform="rotate(-90 735 112)"/><circle cx="735" cy="112" r="40"
-      fill="none" stroke="#3572A5"
-      stroke-width="19"
-      stroke-dasharray="66.97447609492295 251.32741228718345"
-      stroke-dashoffset="-73.91142040169369"
-      transform="rotate(-90 735 112)"/><circle cx="735" cy="112" r="40"
+      transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
       fill="none" stroke="#3178c6"
       stroke-width="19"
-      stroke-dasharray="60.722668957565816 251.32741228718345"
-      stroke-dashoffset="-140.88589649661662"
-      transform="rotate(-90 735 112)"/><circle cx="735" cy="112" r="40"
+      stroke-dasharray="54.08248654523798 251.32741228718345"
+      stroke-dashoffset="-101.84187409336187"
+      transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
+      fill="none" stroke="#f1e05a"
+      stroke-width="19"
+      stroke-dasharray="35.08770146978784 251.32741228718345"
+      stroke-dashoffset="-155.92436063859984"
+      transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
+      fill="none" stroke="#3572A5"
+      stroke-width="19"
+      stroke-dasharray="30.283763551528644 251.32741228718345"
+      stroke-dashoffset="-191.01206210838768"
+      transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
       fill="none" stroke="#b07219"
       stroke-width="19"
-      stroke-dasharray="18.780685265747294 251.32741228718345"
-      stroke-dashoffset="-201.60856545418244"
-      transform="rotate(-90 735 112)"/><circle cx="735" cy="112" r="40"
-      fill="none" stroke="#777"
+      stroke-dasharray="10.361514047126276 251.32741228718345"
+      stroke-dashoffset="-221.29582565991632"
+      transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
+      fill="none" stroke="#336790"
       stroke-width="19"
-      stroke-dasharray="30.938161567253715 251.32741228718345"
-      stroke-dashoffset="-220.38925071992975"
-      transform="rotate(-90 735 112)"/>
+      stroke-dasharray="8.472335576201838 251.32741228718345"
+      stroke-dashoffset="-231.65733970704258"
+      transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
+      fill="none" stroke="#DA5B0B"
+      stroke-width="19"
+      stroke-dasharray="8.312720641595273 251.32741228718345"
+      stroke-dashoffset="-240.1296752832444"
+      transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
+      fill="none" stroke="#663399"
+      stroke-width="19"
+      stroke-dasharray="2.5898073355546445 251.32741228718345"
+      stroke-dashoffset="-248.44239592483967"
+      transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
+      fill="none" stroke="#89e051"
+      stroke-width="19"
+      stroke-dasharray="0.2952090267890804 251.32741228718345"
+      stroke-dashoffset="-251.0322032603943"
+      transform="rotate(-90 735 141.5)"/>
     
       <circle cx="800" cy="72" r="4"
-        fill="#f1e05a"/>
+        fill="#e34c26"/>
       <text x="812" y="77"
     font-family="Arial,sans-serif"
-    font-size="12" fill="#ffffff"
-    font-weight="400">JavaScript</text>
-      <text x="953" y="77"
+    font-size="11" fill="#ffffff"
+    font-weight="400">HTML</text>
+      <text x="946" y="77"
     font-family="Arial,sans-serif"
     font-size="12" fill="#ffffff"
-    font-weight="400">29%</text>
+    font-weight="400">40.52%</text>
     
       <circle cx="800" cy="94" r="4"
-        fill="#3572A5"/>
+        fill="#3178c6"/>
       <text x="812" y="99"
     font-family="Arial,sans-serif"
-    font-size="12" fill="#ffffff"
-    font-weight="400">Python</text>
-      <text x="953" y="99"
+    font-size="11" fill="#ffffff"
+    font-weight="400">TypeScript</text>
+      <text x="946" y="99"
     font-family="Arial,sans-serif"
     font-size="12" fill="#ffffff"
-    font-weight="400">27%</text>
+    font-weight="400">21.52%</text>
     
       <circle cx="800" cy="116" r="4"
-        fill="#3178c6"/>
+        fill="#f1e05a"/>
       <text x="812" y="121"
     font-family="Arial,sans-serif"
-    font-size="12" fill="#ffffff"
-    font-weight="400">TypeScript</text>
-      <text x="953" y="121"
+    font-size="11" fill="#ffffff"
+    font-weight="400">JavaScript</text>
+      <text x="946" y="121"
     font-family="Arial,sans-serif"
     font-size="12" fill="#ffffff"
-    font-weight="400">24%</text>
+    font-weight="400">13.96%</text>
     
       <circle cx="800" cy="138" r="4"
-        fill="#b07219"/>
+        fill="#3572A5"/>
       <text x="812" y="143"
     font-family="Arial,sans-serif"
-    font-size="12" fill="#ffffff"
-    font-weight="400">Java</text>
-      <text x="953" y="143"
+    font-size="11" fill="#ffffff"
+    font-weight="400">Python</text>
+      <text x="946" y="143"
     font-family="Arial,sans-serif"
     font-size="12" fill="#ffffff"
-    font-weight="400">7%</text>
+    font-weight="400">12.05%</text>
     
       <circle cx="800" cy="160" r="4"
-        fill="#777"/>
+        fill="#b07219"/>
       <text x="812" y="165"
     font-family="Arial,sans-serif"
-    font-size="12" fill="#ffffff"
-    font-weight="400">Other</text>
-      <text x="953" y="165"
+    font-size="11" fill="#ffffff"
+    font-weight="400">Java</text>
+      <text x="946" y="165"
     font-family="Arial,sans-serif"
     font-size="12" fill="#ffffff"
-    font-weight="400">12%</text>
+    font-weight="400">4.12%</text>
     
-    <text x="694" y="181"
+      <circle cx="800" cy="182" r="4"
+        fill="#336790"/>
+      <text x="812" y="187"
+    font-family="Arial,sans-serif"
+    font-size="11" fill="#ffffff"
+    font-weight="400">PLpgSQL</text>
+      <text x="946" y="187"
+    font-family="Arial,sans-serif"
+    font-size="12" fill="#ffffff"
+    font-weight="400">3.37%</text>
+    
+      <circle cx="800" cy="204" r="4"
+        fill="#DA5B0B"/>
+      <text x="812" y="209"
+    font-family="Arial,sans-serif"
+    font-size="11" fill="#ffffff"
+    font-weight="400">Jupyter Notebook</text>
+      <text x="946" y="209"
+    font-family="Arial,sans-serif"
+    font-size="12" fill="#ffffff"
+    font-weight="400">3.31%</text>
+    
+      <circle cx="800" cy="226" r="4"
+        fill="#663399"/>
+      <text x="812" y="231"
+    font-family="Arial,sans-serif"
+    font-size="11" fill="#ffffff"
+    font-weight="400">CSS</text>
+      <text x="946" y="231"
+    font-family="Arial,sans-serif"
+    font-size="12" fill="#ffffff"
+    font-weight="400">1.03%</text>
+    
+      <circle cx="800" cy="248" r="4"
+        fill="#89e051"/>
+      <text x="812" y="253"
+    font-family="Arial,sans-serif"
+    font-size="11" fill="#ffffff"
+    font-weight="400">Shell</text>
+      <text x="946" y="253"
+    font-family="Arial,sans-serif"
+    font-size="12" fill="#ffffff"
+    font-weight="400">0.12%</text>
+    
+    <text x="694" y="271"
     font-family="Arial,sans-serif"
     font-size="11" fill="#bdbdbd"
-    font-weight="400">Public repository languages</text>
+    font-weight="400">Accessible repository languages</text>
   
   </svg>
