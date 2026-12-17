@@ -1,0 +1,53 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="1000" height="135"
+  viewBox="0 0 1000 135">
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#4b4b4b"/>
+      <stop offset=".4" stop-color="#151515"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="135" fill="#050505"/>
+  
+  <path d="M0 5 L75 60 H215 L260 100
+    H740 L785 60 H925 L1000 5
+    V65 L940 105 H800 L765 130
+    H235 L200 105 H60 L0 65 Z"
+    fill="url(#metal)" stroke="#54270c"/>
+
+  <path d="M0 15 L75 75 H215 L260 115
+    H740 L785 75 H925 L1000 15"
+    fill="none" stroke="#ff6900"
+    stroke-width="3" filter="url(#glow)"/>
+
+  <path d="M0 15 L75 75 H215 L260 115
+    H740 L785 75 H925 L1000 15"
+    fill="none" stroke="#ffcc78"
+    stroke-width="4" stroke-dasharray="100 1500">
+    <animate attributeName="stroke-dashoffset"
+      from="0" to="-1600" dur="5s"
+      repeatCount="indefinite"/>
+  </path>
+
+  <text x="500" y="40" text-anchor="middle"
+    font-family="Arial,sans-serif" font-size="23"
+    font-style="italic" fill="white">
+    Build
+    <tspan fill="#ff6900"> • </tspan>
+    Learn
+    <tspan fill="#ff6900"> • </tspan>
+    Ship
+    <tspan fill="#ff6900"> • </tspan>
+    Repeat
+  </text>
+
+</svg>

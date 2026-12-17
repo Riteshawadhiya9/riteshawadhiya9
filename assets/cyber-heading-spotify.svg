@@ -1,0 +1,32 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="1000" height="45"
+  viewBox="0 0 1000 45">
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#4b4b4b"/>
+      <stop offset=".4" stop-color="#151515"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="45" fill="#050505"/>
+  
+    <text x="25" y="33"
+    font-family="Arial, sans-serif"
+    font-size="25" font-weight="700"
+    fill="#ff6900">Spotify - Developer Soundtrack</text>
+    <path d="M435 27 H975"
+      stroke="#91400d" stroke-width="1.5"/>
+    <circle cy="27" r="3" fill="#ff9c35">
+      <animate attributeName="cx"
+        values="435;975;435"
+        dur="7s" repeatCount="indefinite"/>
+    </circle>
+</svg>
