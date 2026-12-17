@@ -1,120 +1,172 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/light.svg">
-  <img alt="Ritesh Awadhiya" src="assets/light.svg">
-</picture>
+<!-- Ritesh Awadhiya | Cyber AI Profile Theme -->
+<!-- All theme-specific assets live in assets/. The Original and Marvel backups are preserved. -->
 
-<!-- Top badge + header -->
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=riteshawadhya9.riteshawadhya9" />
-<p align="center">
-  <a href="#">
-    <img src="https://raw.githubusercontent.com/Riteshawadhiya9/riteshawadhiya9/refs/heads/main/assets/img/readmebox.svg" alt="This is Ritesh" />
-  </a>
-</p>
-<div align="center">
-  <a href="#">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&duration=1200&pause=2000&color=80F799&repeat=false&width=950&height=45&lines=Exploring+the+endless+possibilities+of+web+development%2C+building+solutions+that+make+an+impact."
-      alt="Typing SVG"
-    />
-  </a>
+<div align="right">
+  <img src="https://komarev.com/ghpvc/?username=Riteshawadhiya9&label=VISITORS&color=ff6a00&style=flat-square" alt="Visitor count"/>
 </div>
 
----
-# 💫 Hi 👋, I'm Ritesh Awadhiya  
-### 🚀 MERN Stack Developer | Exploring Generative AI & Agentic Systems  
-
-📧 Email: **riteshawadhiya2004@gmail.com**  
-
----
-
-### 🧑‍💻 About Me  
-- 🔭 I’m currently working on full-stack web applications using the MERN stack  
-- 🌱 I’m learning **Generative AI** and **Agentic AI systems**  
-- 👯 I’m open to collaborating on **web and AI-based projects**  
-- 🤔 I’m looking for help with **scalable architecture & AI integrations**  
-- 💬 Ask me about **MERN stack, APIs, and AI in web apps**  
-- ⚡ Fun fact: I enjoy building smart applications that solve real-world problems  
-
----
-
-### 🛠️ Tech Stack  
-- **Frontend:** React.js, HTML, CSS, JavaScript  
-- **Backend:** Node.js, Express.js  
-- **Database:** MongoDB  
-- **Tools & Platforms:** Git, GitHub, VS Code  
-- **Currently Exploring:** Generative AI, Agentic AI  
-
----
-
-### 🔗 Connect With Me  
-- 📧 Email: riteshawadhiya2004@gmail.com
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ritesh.723) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:riteshawadhiya2004@gmail.com) 
-
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
-
-
-<!-- Snake Game Repo View -->
-
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+
+  <img src="assets/cyber-hero.svg" width="100%" alt="Ritesh Awadhiya — AI ML and Full Stack Developer, cyber orange animated banner"/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=19&duration=2300&pause=900&color=FF7900&center=true&vCenter=true&width=950&height=55&lines=Exploring+the+endless+possibilities+of+web+development;Building+solutions+that+make+an+impact;MERN+Stack+%2B+Generative+AI+%2B+RAG;I+build+smart+and+bold+solutions" alt="Animated developer introduction" />
+
+  [![GitHub](https://img.shields.io/badge/GitHub-0b0b0b?style=for-the-badge&logo=github&logoColor=ff7900)](https://github.com/Riteshawadhiya9)
+  [![LeetCode](https://img.shields.io/badge/LeetCode-0b0b0b?style=for-the-badge&logo=leetcode&logoColor=ff7900)](https://leetcode.com/u/Riteshawadhiya08/)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0b0b0b?style=for-the-badge&logo=linkedin&logoColor=ff7900)](https://www.linkedin.com/)
+  [![Instagram](https://img.shields.io/badge/Instagram-0b0b0b?style=for-the-badge&logo=instagram&logoColor=ff7900)](https://instagram.com/ritesh.723)
+  [![Email Me](https://img.shields.io/badge/Email_Me-0b0b0b?style=for-the-badge&logo=gmail&logoColor=ff7900)](mailto:riteshawadhiya2004@gmail.com)
+
 </div>
 
+<img src="assets/cyber-divider.svg" width="100%" alt="Orange animated divider" />
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Riteshawadhiya9&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Riteshawadhiya9&theme=dark&hide_border=false)<br/>
+## 🟠 01 / About Me
 
-## GitHub Overview
+<table><tr>
+<td width="28%"><img src="assets/cyber-robot.svg" width="100%" alt="Animated futuristic orange AI robot" /></td>
+<td width="72%">
+
+**Hey, I'm Ritesh Awadhiya.** A final-year B.Tech CSE (AIML) student and Full Stack Developer.
+
+I build scalable web applications, explore **Generative AI, RAG, and Agentic AI**, and love turning ambitious ideas into real-world products.
+
+`B.Tech CSE (AIML)` · `MERN Stack` · `Next.js` · `GenAI + RAG` · `Open to opportunities`
+
+</td></tr></table>
+
+<img src="assets/cyber-divider.svg" width="100%" alt="Orange animated divider" />
+
+<!-- Your original animated introduction is preserved, but collapsed to keep the cyber layout clean. -->
+<details>
+  <summary>🧩 Original animated developer intro</summary>
+  <div align="center">
+    <img src="assets/img/readmebox.svg" width="80%" alt="Original animated Ritesh developer intro" />
+  </div>
+</details>
+
+## 🎧 02 / Spotify — My Developer Soundtrack
+
+<div align="center">
+  <a href="https://listenbrainz.org/user/Ritesh_spotify/">
+    <img src="assets/spotify.svg" width="100%" alt="Animated Spotify listening card, automatically synced from ListenBrainz" />
+  </a>
+  <sub>Live when ListenBrainz supplies a current track; otherwise shows your latest synced song. GitHub Actions refreshes approximately every 15 minutes, subject to delays.</sub>
+</div>
+
+<img src="assets/cyber-divider.svg" width="100%" alt="Orange animated divider" />
+
+## 🚀 03 / Featured Projects
+
 <table>
-  <tr>
-    <td>
-      <img
-        src="https://kasroudra-stats-card.onrender.com/user?user=riteshawadhiya9&theme=dracula&layout=compact&hide_border=false&include_all_commits=true&count_private=true"
-        alt="Ritesh's GitHub Stats"
-      />
-    </td>
-    <td>
-      <img
-        src="https://github-stats-extended.vercel.app/api/top-langs/?username=riteshawadhiya9&layout=compact&theme=dracula&hide_border=false&langs_count=6"
-        alt="Most Used Languages"
-      />
-    </td>
-  </tr>
+<tr>
+<td width="33%" valign="top">
+  <img src="assets/cyber-ventureos.svg" width="100%" alt="Animated VentureOS concept card" />
+  <h3>VentureOS</h3>
+  Startup ecosystem connecting founders, investors, mentors and talent.
+  <br/><br/>
+  <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>RAG</code>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/PRIVATE-IN_DEVELOPMENT-ff6a00?style=flat-square&labelColor=101010" alt="Private project in development" />
+  <br/>
+  <a href="https://github.com/Riteshawadhiya9/VentureOS">Repository (owner access)</a>
+</td>
+<td width="33%" valign="top">
+  <img src="assets/cyber-cortexai.svg" width="100%" alt="Animated CortexAI concept card" />
+  <h3>CortexAI</h3>
+  AI learning workspace for notes, flashcards, quizzes, revision and knowledge graphs.
+  <br/><br/>
+  <code>Next.js</code> <code>TypeScript</code> <code>MongoDB</code> <code>GenAI</code>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/PRIVATE-IN_DEVELOPMENT-ff6a00?style=flat-square&labelColor=101010" alt="Private project in development" />
+  <br/>
+  <a href="https://github.com/Riteshawadhiya9/CortexAI">Repository (owner access)</a>
+</td>
+<td width="33%" valign="top">
+  <a href="https://redefine-gaming26.netlify.app/"><img src="assets/cyber-gaming.svg" width="100%" alt="Animated 3D gaming website card, click for live demo" /></a>
+  <h3>3D Gaming Website</h3>
+  Immersive responsive gaming website with interactive effects and built-in music player.
+  <br/><br/>
+  <code>React</code> <code>Vite</code> <code>Tailwind</code>
+  <br/><br/>
+  <a href="https://redefine-gaming26.netlify.app/"><img src="https://img.shields.io/badge/▶_LIVE_DEMO-ff6a00?style=for-the-badge&logoColor=white" alt="Live demo" /></a>
+  <br/>
+  <a href="https://github.com/Riteshawadhiya9/3D_Gaming_Website">View public source</a>
+</td>
+</tr>
 </table>
-<br>
 
- <!-- <img src="https://streak-stats.demolab.com/?user=riteshawadhiya9&theme=tokyonight&hide_border=true" alt="Ritesh's GitHub Streak" /> -->
+<sub>VentureOS and CortexAI artwork is concept artwork. Their source code remains private.</sub>
 
-<br>
-<a href="https://github.com/riteshawadhiya9">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=riteshawadhiya9&theme=tokyo-night&custom_title=Ritesh's%20Activity%20Graph&hide_border=true"
-    alt="Ritesh's GitHub Activity Graph"
-  />
-</a>
+<img src="assets/cyber-divider.svg" width="100%" alt="Orange animated divider" />
 
----
-## 🚀 Coding Profiles
+## ⚙️ 04 / Tech Stack
 
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/Riteshawadhiya08?theme=radical&font=Port%20Lligat%20Slab&ext=heatmap" />
-</p>
+<div align="center">
 
----
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Riteshawadhiya9&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+**Languages**
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,cpp,html,css&theme=dark" alt="Java Python JavaScript TypeScript C++ HTML CSS" />
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Riteshawadhiya9&limit=5&theme=dark&combine_all_yearly_contributions=true)
+**Frontend**
 
----
-[![](https://komarev.com/ghpvc/?username=Riteshawadhiya9&icon=0&color=0)](https://visitcount.itsvg.in)
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,threejs&theme=dark" alt="React Next.js Tailwind Vite Three.js" />
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase,mysql&theme=dark" alt="Node.js Express MongoDB Supabase MySQL" />
+
+**AI & Developer Tools**
+
+![GenAI](https://img.shields.io/badge/Generative_AI-101010?style=for-the-badge&logoColor=ff7900)
+![RAG](https://img.shields.io/badge/RAG-101010?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-101010?style=for-the-badge)
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,netlify&theme=dark" alt="Git GitHub VSCode Postman Figma Vercel Netlify" />
+
+</div>
+
+<img src="assets/cyber-divider.svg" width="100%" alt="Orange animated divider" />
+
+## 📊 05 / GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=Riteshawadhiya9&show_icons=true&bg_color=0D0D0D&title_color=FF6A00&icon_color=FF6A00&text_color=FFFFFF&border_color=FF6A00&include_all_commits=true" alt="GitHub stats" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Riteshawadhiya9&layout=compact&bg_color=0D0D0D&title_color=FF6A00&text_color=FFFFFF&border_color=FF6A00&langs_count=6" alt="Most used languages" />
+
+<img width="90%" src="https://streak-stats.demolab.com/?user=Riteshawadhiya9&background=0D0D0D&border=FF6A00&ring=FF6A00&fire=FF6A00&currStreakLabel=FF6A00&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=AAAAAA&stroke=333333" alt="GitHub streak" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Riteshawadhiya9&bg_color=0D0D0D&color=FF6A00&line=FF6A00&point=FFFFFF&area=true&area_color=FF6A00&hide_border=true" alt="GitHub contribution activity" />
+
+</div>
+
+<img src="assets/cyber-divider.svg" width="100%" alt="Orange animated divider" />
+
+## 🎯 06 / LeetCode — Coding Arena
+
+<div align="center">
+  <a href="https://leetcode.com/u/Riteshawadhiya08/">
+    <img width="88%" src="https://leetcard.jacoblin.cool/Riteshawadhiya08?theme=dark&font=Inter&ext=heatmap" alt="Live LeetCode statistics" />
+  </a>
+</div>
+
+<img src="assets/cyber-divider.svg" width="100%" alt="Orange animated divider" />
+
+## 🌌 07 / 3D Contribution Universe
+
+<div align="center">
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Automatically generated 3D GitHub contributions" />
+</div>
+
+<img src="assets/cyber-divider.svg" width="100%" alt="Orange animated divider" />
+
+## 🐍 08 / Animated Contribution Snake
+
+<div align="center">
+  <img src="assets/cyber-snake.svg" width="100%" alt="Animated orange snake generated from actual GitHub contributions" />
+</div>
+
+<div align="center">
+  <img src="assets/cyber-footer.svg" width="100%" alt="Animated cyber footer: Build Learn Ship Repeat" />
+</div>
