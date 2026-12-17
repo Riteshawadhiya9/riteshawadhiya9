@@ -1,0 +1,43 @@
+name: Cyber Spotify Card
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cyber-spotify-card
+  cancel-in-progress: false
+
+jobs:
+  update-spotify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate Spotify card
+        env:
+          LISTENBRAINZ_USER: Ritesh_spotify
+        run: node scripts/spotify.js
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/spotify.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Update Spotify card"
+          git pull --rebase origin main
+          git push origin HEAD:main
