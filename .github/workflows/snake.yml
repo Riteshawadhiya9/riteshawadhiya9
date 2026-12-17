@@ -1,0 +1,39 @@
+name: Cyber Contribution Snake
+
+on:
+  schedule:
+    - cron: "31 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Generate orange snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Riteshawadhiya9
+          outputs: |
+            assets/cyber-snake.svg?palette=github-dark&color_snake=%23ff7900&color_dots=%23161616,%234d2100,%23883b00,%23cc5800,%23ff7900
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/cyber-snake.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Update animated Cyber snake"
+          git pull --rebase origin main
+          git push origin HEAD:main
