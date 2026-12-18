@@ -21,7 +21,7 @@
 
 <img src="assets/cyber-heading-spotify.svg" width="100%"/>
 
-<a href="https://listenbrainz.org/user/Ritesh_spotify/">
+<a href="https://open.spotify.com/playlist/2zlpLmgXfgc4VtO1EpwaoN">
 <img src="assets/spotify.svg" width="100%" alt="Spotify"/>
 </a>
 
