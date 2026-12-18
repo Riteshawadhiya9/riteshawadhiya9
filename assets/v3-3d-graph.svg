@@ -2569,6 +2569,33 @@
         </g>
         <g>
           <polygon
+            points="916.4,145.3772233983162 928.4,149.3772233983162
+            928.4,186 916.4,182"
+            fill="url(#glass)" stroke="#ff8b28"
+            stroke-width=".6"/>
+
+          <polygon
+            points="928.4,149.3772233983162 935.4,143.3772233983162
+            935.4,180 928.4,186"
+            fill="#451000" stroke="#ff8b28"
+            stroke-width=".6"/>
+
+          <polygon
+            points="916.4,145.3772233983162 923.4,139.3772233983162
+            935.4,143.3772233983162 928.4,149.3772233983162"
+            fill="#ff7800" stroke="#ff8b28"
+            stroke-width=".7"
+            filter='url(#glow)'>
+            
+              <animate attributeName="opacity"
+                values=".6;1;.6"
+                dur="5s"
+                repeatCount="indefinite"/>
+            
+          </polygon>
+        </g>
+        <g>
+          <polygon
             points="93,174.85786437626905 105,178.85786437626905
             105,198 93,194"
             fill="url(#glass)" stroke="#ff8b28"
@@ -3823,20 +3850,20 @@
         </g>
         <g>
           <polygon
-            points="909.4,142.0958424017657 921.4,146.0958424017657
+            points="909.4,140.01020514433645 921.4,144.01020514433645
             921.4,198 909.4,194"
             fill="url(#glass)" stroke="#ff8b28"
             stroke-width=".6"/>
 
           <polygon
-            points="921.4,146.0958424017657 928.4,140.0958424017657
+            points="921.4,144.01020514433645 928.4,138.01020514433645
             928.4,192 921.4,198"
             fill="#451000" stroke="#ff8b28"
             stroke-width=".6"/>
 
           <polygon
-            points="909.4,142.0958424017657 916.4,136.0958424017657
-            928.4,140.0958424017657 921.4,146.0958424017657"
+            points="909.4,140.01020514433645 916.4,134.01020514433645
+            928.4,138.01020514433645 921.4,144.01020514433645"
             fill="#ff7800" stroke="#ff8b28"
             stroke-width=".7"
             filter='url(#glow)'>
@@ -8941,6 +8968,6 @@
     <text x="25" y="266"
     font-family="Arial,sans-serif"
     font-size="16" fill="#ff6900"
-    font-weight="700">1090 contributions in the last year</text>
+    font-weight="700">1102 contributions in the last year</text>
   
   </svg>
