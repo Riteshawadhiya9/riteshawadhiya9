@@ -177,7 +177,7 @@
         <text x="150" y="224"
           text-anchor="middle"
           font-family="Arial" font-size="14"
-          fill="white">LangSmith</text>
+          fill="white">LangGraph</text>
       
         <rect x="208" y="140"
           width="84" height="65" rx="10"
