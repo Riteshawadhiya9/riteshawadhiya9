@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 235" width="1000" height="235" role="img" aria-label="Playlist rotation: Akh Lad Jaave by Badshah, Asees Kaur, Jubin Nautiyal">
-<!-- selected-playlist-index: 17 -->
-<title>My playlist — Akh Lad Jaave by Badshah, Asees Kaur, Jubin Nautiyal</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 235" width="1000" height="235" role="img" aria-label="Playlist rotation: Ophelia by Artist awaiting match">
+<!-- selected-playlist-index: 18 -->
+<title>My playlist — Ophelia by Artist awaiting match</title>
 <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#090909"/><stop offset=".6" stop-color="#15100c"/><stop offset="1" stop-color="#090909"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
 <rect x="1" y="1" width="998" height="233" rx="19" fill="url(#bg)" stroke="#ff6a00" stroke-width="2"/>
 <rect x="14" y="15" width="9" height="9" rx="4.5" fill="#1ed760"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></rect>
 <text x="32" y="33" font-family="Arial, sans-serif" font-weight="bold" font-size="23" fill="#fff">Spotify <tspan fill="#ff7a00">// PLAYLIST ROTATION</tspan></text>
-<text x="966" y="28" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#faaa60">TRACK 18 / 138</text>
+<text x="966" y="28" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#faaa60">TRACK 19 / 138</text>
 <path d="M20 43 H980" stroke="#602a0d" stroke-width="1"/>
 <rect x="32" y="58" width="128" height="128" rx="9" fill="#251004"/><g><animateTransform attributeName="transform" type="rotate" from="0 96 122" to="360 96 122" dur="12s" repeatCount="indefinite"/><circle cx="96" cy="122" r="54" fill="#130d0a" stroke="#f46d0a" stroke-width="2"/><circle cx="96" cy="122" r="26" fill="#b94a00"/><circle cx="96" cy="122" r="7" fill="#0d0d0d"/><path d="M54 76 A59 59 0 0 1 144 88" stroke="#ffa83a" stroke-width="5" stroke-linecap="round" fill="none"/></g>
 <text x="182" y="80" font-family="Arial,sans-serif" font-size="13" font-weight="bold" letter-spacing="1.7" fill="#ff7900">● ON MY PLAYLIST</text>
-<text x="182" y="114" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#fff">Akh Lad Jaave</text>
-<text x="182" y="140" font-family="Arial,sans-serif" font-size="16" fill="#dddddd">Badshah, Asees Kaur, Jubin Nautiyal</text>
-<text x="182" y="162" font-family="Arial,sans-serif" font-size="14" fill="#a58b77">Loveyatri</text>
+<text x="182" y="114" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#fff">Ophelia</text>
+<text x="182" y="140" font-family="Arial,sans-serif" font-size="16" fill="#dddddd">Artist awaiting match</text>
+<text x="182" y="162" font-family="Arial,sans-serif" font-size="14" fill="#a58b77">Album awaiting match</text>
 <path d="M182 181 H684" stroke="#4a3727" stroke-width="4" stroke-linecap="round"/>
 <path d="M182 181 H360" stroke="#ff7000" stroke-width="4" stroke-linecap="round"><animate attributeName="d" values="M182 181 H220;M182 181 H540;M182 181 H220" dur="12s" repeatCount="indefinite"/></path>
 <text x="182" y="206" font-family="Arial,sans-serif" font-size="12" fill="#ffaf61">@Riteshawadhiya9</text>
