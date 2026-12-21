@@ -7565,6 +7565,28 @@
         </g>
         <g>
           <polygon
+            points="888.4,228 900.4,232
+            900.4,234 888.4,230"
+            fill="#171717" stroke="#454545"
+            stroke-width=".6"/>
+
+          <polygon
+            points="900.4,232 907.4,226
+            907.4,228 900.4,234"
+            fill="#0d0d0d" stroke="#454545"
+            stroke-width=".6"/>
+
+          <polygon
+            points="888.4,228 895.4,222
+            907.4,226 900.4,232"
+            fill="#242424" stroke="#454545"
+            stroke-width=".7"
+            >
+            
+          </polygon>
+        </g>
+        <g>
+          <polygon
             points="65,240 77,244
             77,246 65,242"
             fill="#171717" stroke="#454545"
@@ -8863,6 +8885,6 @@
     <text x="25" y="266"
     font-family="Arial,sans-serif"
     font-size="16" fill="#ff6900"
-    font-weight="700">1122 contributions in the last year</text>
+    font-weight="700">1120 contributions in the last year</text>
   
   </svg>
