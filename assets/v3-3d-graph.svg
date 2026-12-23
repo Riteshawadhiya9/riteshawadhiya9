@@ -5082,6 +5082,28 @@
         </g>
         <g>
           <polygon
+            points="902.4,204 914.4,208
+            914.4,210 902.4,206"
+            fill="#171717" stroke="#454545"
+            stroke-width=".6"/>
+
+          <polygon
+            points="914.4,208 921.4,202
+            921.4,204 914.4,210"
+            fill="#0d0d0d" stroke="#454545"
+            stroke-width=".6"/>
+
+          <polygon
+            points="902.4,204 909.4,198
+            921.4,202 914.4,208"
+            fill="#242424" stroke="#454545"
+            stroke-width=".7"
+            >
+            
+          </polygon>
+        </g>
+        <g>
+          <polygon
             points="79,216 91,220
             91,222 79,218"
             fill="#171717" stroke="#454545"
@@ -6321,23 +6343,28 @@
         </g>
         <g>
           <polygon
-            points="895.4,216 907.4,220
+            points="895.4,198.85786437626905 907.4,202.85786437626905
             907.4,222 895.4,218"
-            fill="#171717" stroke="#454545"
+            fill="url(#glass)" stroke="#ff8b28"
             stroke-width=".6"/>
 
           <polygon
-            points="907.4,220 914.4,214
+            points="907.4,202.85786437626905 914.4,196.85786437626905
             914.4,216 907.4,222"
-            fill="#0d0d0d" stroke="#454545"
+            fill="#451000" stroke="#ff8b28"
             stroke-width=".6"/>
 
           <polygon
-            points="895.4,216 902.4,210
-            914.4,214 907.4,220"
-            fill="#242424" stroke="#454545"
+            points="895.4,198.85786437626905 902.4,192.85786437626905
+            914.4,196.85786437626905 907.4,202.85786437626905"
+            fill="#ff7800" stroke="#ff8b28"
             stroke-width=".7"
-            >
+            filter='url(#glow)'>
+            
+              <animate attributeName="opacity"
+                values=".6;1;.6"
+                dur="5s"
+                repeatCount="indefinite"/>
             
           </polygon>
         </g>
@@ -8912,6 +8939,6 @@
     <text x="25" y="266"
     font-family="Arial,sans-serif"
     font-size="16" fill="#ff6900"
-    font-weight="700">1123 contributions in the last year</text>
+    font-weight="700">1125 contributions in the last year</text>
   
   </svg>
