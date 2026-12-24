@@ -3833,6 +3833,28 @@
         </g>
         <g>
           <polygon
+            points="909.4,192 921.4,196
+            921.4,198 909.4,194"
+            fill="#171717" stroke="#454545"
+            stroke-width=".6"/>
+
+          <polygon
+            points="921.4,196 928.4,190
+            928.4,192 921.4,198"
+            fill="#0d0d0d" stroke="#454545"
+            stroke-width=".6"/>
+
+          <polygon
+            points="909.4,192 916.4,186
+            928.4,190 921.4,196"
+            fill="#242424" stroke="#454545"
+            stroke-width=".7"
+            >
+            
+          </polygon>
+        </g>
+        <g>
+          <polygon
             points="86,204 98,208
             98,210 86,206"
             fill="#171717" stroke="#454545"
@@ -5082,23 +5104,28 @@
         </g>
         <g>
           <polygon
-            points="902.4,204 914.4,208
+            points="902.4,181 914.4,185
             914.4,210 902.4,206"
-            fill="#171717" stroke="#454545"
+            fill="url(#glass)" stroke="#ff8b28"
             stroke-width=".6"/>
 
           <polygon
-            points="914.4,208 921.4,202
+            points="914.4,185 921.4,179
             921.4,204 914.4,210"
-            fill="#0d0d0d" stroke="#454545"
+            fill="#451000" stroke="#ff8b28"
             stroke-width=".6"/>
 
           <polygon
-            points="902.4,204 909.4,198
-            921.4,202 914.4,208"
-            fill="#242424" stroke="#454545"
+            points="902.4,181 909.4,175
+            921.4,179 914.4,185"
+            fill="#ff7800" stroke="#ff8b28"
             stroke-width=".7"
-            >
+            filter='url(#glow)'>
+            
+              <animate attributeName="opacity"
+                values=".6;1;.6"
+                dur="5s"
+                repeatCount="indefinite"/>
             
           </polygon>
         </g>
@@ -8939,6 +8966,6 @@
     <text x="25" y="266"
     font-family="Arial,sans-serif"
     font-size="16" fill="#ff6900"
-    font-weight="700">1125 contributions in the last year</text>
+    font-weight="700">1129 contributions in the last year</text>
   
   </svg>
