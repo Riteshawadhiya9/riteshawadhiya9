@@ -87,7 +87,7 @@
       <text x="303" y="115.75"
         text-anchor="end" font-family="Arial"
         font-size="17" font-weight="bold" fill="white">
-        580
+        611
       </text>
     
       <g transform="translate(18 146.5) scale(0.6666666666666666)"
@@ -103,7 +103,7 @@
       <text x="303" y="161.5"
         text-anchor="end" font-family="Arial"
         font-size="17" font-weight="bold" fill="white">
-        1,194
+        1,225
       </text>
     
       <g transform="translate(18 192.25) scale(0.6666666666666666)"
@@ -170,7 +170,7 @@
       fill="#19110c" stroke="#71340c"/>
     <g font-family="Arial,sans-serif" text-anchor="middle">
       <text x="424" y="65" font-size="13" fill="#bdbdbd">Current Streak</text>
-      <text x="424" y="96" font-size="25" font-weight="bold" fill="#ff6900">20 Days</text>
+      <text x="424" y="96" font-size="25" font-weight="bold" fill="#ff6900">22 Days</text>
       <text x="576" y="65" font-size="13" fill="#bdbdbd">Longest Streak</text>
       <text x="576" y="96" font-size="25" font-weight="bold" fill="#ffad42">25 Days</text>
       <text x="576" y="113" font-size="10" fill="#bdbdbd">Past year</text>
@@ -480,10 +480,13 @@
         <title>2026-12-22: 2 contributions</title>
       </rect><rect x="625" y="187"
         width="15" height="9" rx="2" fill="#ff8500">
-        <title>2026-12-23: 4 contributions</title>
+        <title>2026-12-23: 8 contributions</title>
       </rect><rect x="625" y="199"
-        width="15" height="9" rx="2" fill="#202020">
-        <title>2026-12-24: 0 contributions</title>
+        width="15" height="9" rx="2" fill="#ff8500">
+        <title>2026-12-24: 21 contributions</title>
+      </rect><rect x="625" y="211"
+        width="15" height="9" rx="2" fill="#ff8500">
+        <title>2026-12-25: 6 contributions</title>
       </rect>
     <text x="359" y="250"
     font-family="Arial,sans-serif"
@@ -516,48 +519,48 @@
     <circle cx="735" cy="141.5" r="40"
       fill="none" stroke="#e34c26"
       stroke-width="19"
-      stroke-dasharray="98.07988525188279 251.32741228718345"
+      stroke-dasharray="97.11065703263249 251.32741228718345"
       stroke-dashoffset="0"
       transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
       fill="none" stroke="#3178c6"
       stroke-width="19"
-      stroke-dasharray="55.614324702792636 251.32741228718345"
-      stroke-dashoffset="-98.07988525188279"
+      stroke-dasharray="55.064742362253945 251.32741228718345"
+      stroke-dashoffset="-97.11065703263249"
       transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
       fill="none" stroke="#f1e05a"
       stroke-width="19"
-      stroke-dasharray="36.01457745480117 251.32741228718345"
-      stroke-dashoffset="-153.69420995467542"
+      stroke-dasharray="37.95262991291596 251.32741228718345"
+      stroke-dashoffset="-152.17539939488643"
       transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
       fill="none" stroke="#3572A5"
       stroke-width="19"
-      stroke-dasharray="29.165096190258357 251.32741228718345"
-      stroke-dashoffset="-189.7087874094766"
+      stroke-dasharray="28.87688587912114 251.32741228718345"
+      stroke-dashoffset="-190.1280293078024"
       transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
       fill="none" stroke="#336790"
       stroke-width="19"
-      stroke-dasharray="11.68018908738686 251.32741228718345"
-      stroke-dashoffset="-218.87388359973497"
+      stroke-dasharray="11.564765126188277 251.32741228718345"
+      stroke-dashoffset="-219.00491518692354"
       transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
       fill="none" stroke="#b07219"
       stroke-width="19"
-      stroke-dasharray="9.978764804016476 251.32741228718345"
-      stroke-dashoffset="-230.55407268712182"
+      stroke-dasharray="9.880154366040573 251.32741228718345"
+      stroke-dashoffset="-230.5696803131118"
       transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
       fill="none" stroke="#DA5B0B"
       stroke-width="19"
-      stroke-dasharray="8.005652821266809 251.32741228718345"
-      stroke-dashoffset="-240.53283749113828"
+      stroke-dasharray="7.926540732096175 251.32741228718345"
+      stroke-dashoffset="-240.4498346791524"
       transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
       fill="none" stroke="#663399"
       stroke-width="19"
-      stroke-dasharray="2.5046178245400252 251.32741228718345"
-      stroke-dashoffset="-248.5384903124051"
+      stroke-dasharray="2.669542227405836 251.32741228718345"
+      stroke-dashoffset="-248.37637541124857"
       transform="rotate(-90 735 141.5)"/><circle cx="735" cy="141.5" r="40"
       fill="none" stroke="#89e051"
       stroke-width="19"
-      stroke-dasharray="0.2843041502383374 251.32741228718345"
-      stroke-dashoffset="-251.0431081369451"
+      stroke-dasharray="0.2814946485290592 251.32741228718345"
+      stroke-dashoffset="-251.0459176386544"
       transform="rotate(-90 735 141.5)"/>
     
       <circle cx="800" cy="72" r="4"
@@ -569,7 +572,7 @@
       <text x="946" y="77"
     font-family="Arial,sans-serif"
     font-size="12" fill="#ffffff"
-    font-weight="400">39.02%</text>
+    font-weight="400">38.64%</text>
     
       <circle cx="800" cy="94" r="4"
         fill="#3178c6"/>
@@ -580,7 +583,7 @@
       <text x="946" y="99"
     font-family="Arial,sans-serif"
     font-size="12" fill="#ffffff"
-    font-weight="400">22.13%</text>
+    font-weight="400">21.91%</text>
     
       <circle cx="800" cy="116" r="4"
         fill="#f1e05a"/>
@@ -591,7 +594,7 @@
       <text x="946" y="121"
     font-family="Arial,sans-serif"
     font-size="12" fill="#ffffff"
-    font-weight="400">14.33%</text>
+    font-weight="400">15.10%</text>
     
       <circle cx="800" cy="138" r="4"
         fill="#3572A5"/>
@@ -602,7 +605,7 @@
       <text x="946" y="143"
     font-family="Arial,sans-serif"
     font-size="12" fill="#ffffff"
-    font-weight="400">11.60%</text>
+    font-weight="400">11.49%</text>
     
       <circle cx="800" cy="160" r="4"
         fill="#336790"/>
@@ -613,7 +616,7 @@
       <text x="946" y="165"
     font-family="Arial,sans-serif"
     font-size="12" fill="#ffffff"
-    font-weight="400">4.65%</text>
+    font-weight="400">4.60%</text>
     
       <circle cx="800" cy="182" r="4"
         fill="#b07219"/>
@@ -624,7 +627,7 @@
       <text x="946" y="187"
     font-family="Arial,sans-serif"
     font-size="12" fill="#ffffff"
-    font-weight="400">3.97%</text>
+    font-weight="400">3.93%</text>
     
       <circle cx="800" cy="204" r="4"
         fill="#DA5B0B"/>
@@ -635,7 +638,7 @@
       <text x="946" y="209"
     font-family="Arial,sans-serif"
     font-size="12" fill="#ffffff"
-    font-weight="400">3.19%</text>
+    font-weight="400">3.15%</text>
     
       <circle cx="800" cy="226" r="4"
         fill="#663399"/>
@@ -646,7 +649,7 @@
       <text x="946" y="231"
     font-family="Arial,sans-serif"
     font-size="12" fill="#ffffff"
-    font-weight="400">1.00%</text>
+    font-weight="400">1.06%</text>
     
       <circle cx="800" cy="248" r="4"
         fill="#89e051"/>
