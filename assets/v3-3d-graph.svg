@@ -7590,6 +7590,33 @@
         </g>
         <g>
           <polygon
+            points="888.4,210.85786437626905 900.4,214.85786437626905
+            900.4,234 888.4,230"
+            fill="url(#glass)" stroke="#ff8b28"
+            stroke-width=".6"/>
+
+          <polygon
+            points="900.4,214.85786437626905 907.4,208.85786437626905
+            907.4,228 900.4,234"
+            fill="#451000" stroke="#ff8b28"
+            stroke-width=".6"/>
+
+          <polygon
+            points="888.4,210.85786437626905 895.4,204.85786437626905
+            907.4,208.85786437626905 900.4,214.85786437626905"
+            fill="#ff7800" stroke="#ff8b28"
+            stroke-width=".7"
+            filter='url(#glow)'>
+            
+              <animate attributeName="opacity"
+                values=".6;1;.6"
+                dur="5s"
+                repeatCount="indefinite"/>
+            
+          </polygon>
+        </g>
+        <g>
+          <polygon
             points="65,240 77,244
             77,246 65,242"
             fill="#171717" stroke="#454545"
@@ -8893,6 +8920,6 @@
     <text x="25" y="266"
     font-family="Arial,sans-serif"
     font-size="16" fill="#ff6900"
-    font-weight="700">1161 contributions in the last year</text>
+    font-weight="700">1163 contributions in the last year</text>
   
   </svg>
