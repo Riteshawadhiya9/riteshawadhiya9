@@ -5097,6 +5097,28 @@
         </g>
         <g>
           <polygon
+            points="902.4,204 914.4,208
+            914.4,210 902.4,206"
+            fill="#171717" stroke="#454545"
+            stroke-width=".6"/>
+
+          <polygon
+            points="914.4,208 921.4,202
+            921.4,204 914.4,210"
+            fill="#0d0d0d" stroke="#454545"
+            stroke-width=".6"/>
+
+          <polygon
+            points="902.4,204 909.4,198
+            921.4,202 914.4,208"
+            fill="#242424" stroke="#454545"
+            stroke-width=".7"
+            >
+            
+          </polygon>
+        </g>
+        <g>
+          <polygon
             points="79,216 91,220
             91,222 79,218"
             fill="#171717" stroke="#454545"
