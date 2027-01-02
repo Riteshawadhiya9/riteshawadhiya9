@@ -1310,6 +1310,33 @@
         </g>
         <g>
           <polygon
+            points="923.4,147.67949192431124 935.4,151.67949192431124
+            935.4,174 923.4,170"
+            fill="url(#glass)" stroke="#ff8b28"
+            stroke-width=".6"/>
+
+          <polygon
+            points="935.4,151.67949192431124 942.4,145.67949192431124
+            942.4,168 935.4,174"
+            fill="#451000" stroke="#ff8b28"
+            stroke-width=".6"/>
+
+          <polygon
+            points="923.4,147.67949192431124 930.4,141.67949192431124
+            942.4,145.67949192431124 935.4,151.67949192431124"
+            fill="#ff7800" stroke="#ff8b28"
+            stroke-width=".7"
+            filter='url(#glow)'>
+            
+              <animate attributeName="opacity"
+                values=".6;1;.6"
+                dur="5s"
+                repeatCount="indefinite"/>
+            
+          </polygon>
+        </g>
+        <g>
+          <polygon
             points="100,180 112,184
             112,186 100,182"
             fill="#171717" stroke="#454545"
@@ -2584,20 +2611,20 @@
         </g>
         <g>
           <polygon
-            points="916.4,167 928.4,171
+            points="916.4,150.5424868893541 928.4,154.5424868893541
             928.4,186 916.4,182"
             fill="url(#glass)" stroke="#ff8b28"
             stroke-width=".6"/>
 
           <polygon
-            points="928.4,171 935.4,165
+            points="928.4,154.5424868893541 935.4,148.5424868893541
             935.4,180 928.4,186"
             fill="#451000" stroke="#ff8b28"
             stroke-width=".6"/>
 
           <polygon
-            points="916.4,167 923.4,161
-            935.4,165 928.4,171"
+            points="916.4,150.5424868893541 923.4,144.5424868893541
+            935.4,148.5424868893541 928.4,154.5424868893541"
             fill="#ff7800" stroke="#ff8b28"
             stroke-width=".7"
             filter='url(#glow)'>
@@ -9028,6 +9055,6 @@
     <text x="25" y="266"
     font-family="Arial,sans-serif"
     font-size="16" fill="#ff6900"
-    font-weight="700">1185 contributions in the last year</text>
+    font-weight="700">1194 contributions in the last year</text>
   
   </svg>
